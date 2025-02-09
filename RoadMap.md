@@ -15,3 +15,9 @@ The road to *1.0*:
     - [ ] Get Account Balances
     - [ ] Query Accounts
     - [ ] Query Transfers
+- [ ] Tooling
+  - Scripts
+    - [ ] Init Tigerbeetle DB
+    - [ ] Start Tigerbeetle DB
+    - [ ] Stop Tigerbeetle DB
+    - [ ] [[tigerbeetle-hs REPL]]
